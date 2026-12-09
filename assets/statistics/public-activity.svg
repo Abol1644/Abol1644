@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="161" viewBox="0 0 590 161" role="img" aria-labelledby="title desc">
+  <title id="title">Public GitHub activity</title>
+  <desc id="desc">19 public repositories excluding forks. 1 public pull request authored. Top primary languages by repository count. TypeScript: 7. Python: 5. CSS: 2.</desc>
+  <rect x=".5" y=".5" width="589" height="160" rx="12" fill="#0B151B" stroke="#304642"/>
+  <path d="M24 27h15" stroke="#03C39A" stroke-width="2"/>
+  <path d="M163 53v82m147-108v108" stroke="#304642"/>
+  <g font-family="system-ui, sans-serif">
+    <g fill="#ADBDB7" font-size="17">
+      <text x="24" y="113">Public source</text>
+      <text x="24" y="134">repositories</text>
+      <text x="183" y="113">Public pull</text>
+      <text x="183" y="134">requests</text>
+      <text x="338" y="38">Top primary languages</text>
+    </g>
+    <g fill="#F5F6F4" font-size="39" font-weight="600">
+      <text x="24" y="85">19</text>
+      <text x="183" y="85">1</text>
+    </g>
+    <g fill="#F5F6F4" font-size="19">
+    <text x="338" y="76">TypeScript</text>
+    <text x="565" y="76" text-anchor="end" fill="#85DCC9">7</text>
+    <text x="338" y="102">Python</text>
+    <text x="565" y="102" text-anchor="end" fill="#85DCC9">5</text>
+    <text x="338" y="128">CSS</text>
+    <text x="565" y="128" text-anchor="end" fill="#85DCC9">2</text>
+    </g>
+  </g>
+</svg>

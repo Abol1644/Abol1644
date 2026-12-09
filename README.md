@@ -1,126 +1,52 @@
-<!-- ========================= HERO ========================= -->
+<picture>
+  <source media="(max-width: 540px) and (prefers-reduced-motion: no-preference)" srcset="./assets/hero/hero-mobile-motion.svg">
+  <source media="(max-width: 540px)" srcset="./assets/hero/hero-mobile.svg">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/hero/hero-motion.svg">
+  <img src="./assets/hero/hero.svg" width="820" alt="">
+</picture>
 
-<div align="center">
+**Abolfazl Bagheri · UI/UX Designer & Front-End Developer**
 
-# ABOLFAZL BAGHERI
+I design and build interfaces for storefronts, operations software, and browser tools. My work spans interaction design, responsive layouts, and the React components that bring them into production.
 
-### Frontend Engineer · Product Designer · AI Systems Builder
+[Portfolio](https://abol1644.github.io/portfolio/) · [Email](mailto:a.bgh04140@gmail.com)
+
+## Selected projects
+
+<a href="https://abol1644.github.io/portfolio/"><img src="./assets/projects/portfolio.svg" width="820" alt="Visit Portfolio"></a>
+
+A personal site with an editorial layout, scroll-driven motion, and a collection of project studies.\
+**Next.js · React · TypeScript · GSAP** · [Source](https://github.com/Abol1644/portfolio)
+
+<a href="https://abol1644.github.io/portfolio/projects/orbit-store/"><img src="./assets/projects/orbit-store.svg" width="820" alt="View Orbit Store on my portfolio"></a>
+
+An online storefront for browsing a product catalog.\
+**Next.js · React · TypeScript**
+
+<a href="https://abol1644.github.io/portfolio/projects/tisheh-manager/"><img src="./assets/projects/tisheh-manager.svg" width="820" alt="View Tisheh Manager on my portfolio"></a>
+
+A Persian, right-to-left operations interface for construction sales, orders, warehouses, and distribution.\
+**React · TypeScript · Material UI**
+
+<a href="https://abol1644.github.io/image-toolkit/"><img src="./assets/projects/image-toolkit.svg" width="820" alt="Open Image Toolkit"></a>
+
+An in-browser image editor for cropping, resizing, and batch export. Images stay on the device.\
+**React · TypeScript · Vite · Canvas API** · [Source](https://github.com/Abol1644/image-toolkit)
+
+## Technology stack
 
 <p>
-Building software that scales without becoming ugly, confusing, or exhausting to maintain.
+  <img src="./assets/technologies/design.svg" width="258" alt="Design and motion: Figma, GSAP">
+  <img src="./assets/technologies/frontend.svg" width="258" alt="Front-end: TypeScript, React, Next.js, Vite">
+  <img src="./assets/technologies/tooling.svg" width="258" alt="Tooling and testing: Git, Playwright, Vitest">
 </p>
 
-<br />
+## Engineering philosophy
 
-<p>
-<a href="https://github.com/Abol1644">
-<img src="https://img.shields.io/github/followers/Abol1644?label=Followers&style=flat&color=20232a&logo=github" alt="Followers" />
-</a>
-<a href="https://github.com/Abol1644?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-View%20Work-blue?style=flat&logo=files" alt="Repositories" />
-</a>
-</p>
+I map the workflow and its edge cases before I write components. I keep component boundaries clear, test important interactions, and use motion to show what changed. I want the next person who opens the code to understand how the interface fits together.
 
-</div>
+## GitHub activity
 
----
+[![Public source repository count, public pull requests authored, and primary languages by repository count](./assets/statistics/public-activity.svg)](./assets/statistics/public-activity.svg)
 
-## ✦ Mission
-
-> I design products before I build them.  
-> I care about architecture as much as I care about interface quality.  
-> I build systems that stay understandable long after the first release.
-
----
-
-## ✦ Selected Work
-
-*(Note: For true soft shadows, replace this table with Figma-exported SVG cards)*
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-### 📦 Tisheh Manager Suite
-Enterprise management platform focused on sales, warehouse, distribution, fleet, and operational workflows.
-
-**Stack:** React · TypeScript · Vite · MUI · Zustand
-
-[View Repository](https://github.com/Abol1644)
-    </td>
-    <td width="50%" valign="top">
-
-### 🤖 AI Project Assistant
-AI workflow project for tool calling, RAG, prompt compilation, and multi-agent coordination.
-
-**Stack:** MCP · RAG · Tool Calling · AI Agents
-
-[View Repository](https://github.com/Abol1644)
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### ⏱️ Flip Clock
-A clean productivity-focused UI concept built around motion, clarity, and focus.
-
-**Stack:** React · TypeScript · Animation
-
-[View Repository](https://github.com/Abol1644)
-    </td>
-    <td width="50%" valign="top">
-
-### 🎨 Design & Systems Thinking
-A continuous focus on product design, frontend architecture, and AI-native workflows.
-
-**Stack:** Figma · React · TypeScript · Linux · Git
-
-[View Repository](https://github.com/Abol1644)
-    </td>
-  </tr>
-</table>
-
----
-
-## ✦ Engineering Principles
-
-| Principle | Philosophy |
-| :--- | :--- |
-| **Design before code** | Make the structure clear before adding complexity. |
-| **Performance is a feature** | Fast interfaces feel more trustworthy. |
-| **Readable code wins** | Future maintainers matter more than the current mood. |
-| **Simple systems survive** | Clean file structures (components, pages, hooks, APIs) age better than clever ones. |
-| **Developer experience matters** | Good tooling saves real time and real sanity. |
-
----
-
-## ✦ Toolbox
-
-**Languages:** `TypeScript` `JavaScript`  
-**Frontend:** `React` `Vite` `Zustand` `TanStack Query` `MUI`  
-**Design:** `Figma` `Adobe Photoshop` `Adobe Illustrator`  
-**AI / Systems:** `OpenAI` `MCP` `RAG` `Tool Calling` `Multi-Agent Systems`  
-**Workflow:** `Git` `Linux` `Node.js` 
-
----
-
-## ✦ GitHub Stats
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Abol1644&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
-
-</div>
-
----
-
-<div align="center">
-
-### Let's Build
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/Abol1644)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:a.bgh04140@gmail.com)
-
-<p><i>Building software that remains understandable as it grows.</i></p>
-
-</div>
+[Public repositories](https://github.com/Abol1644?tab=repositories) · [Public pull requests](https://github.com/search?q=author%3AAbol1644+is%3Apr+is%3Apublic&type=pullrequests)
